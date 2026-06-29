@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install *)",
+      "Bash(sudo brew install xcodegen)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/FredNik/Library/Developer/Toolchains/swift-latest.xctoolchain/usr/bin/**)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}

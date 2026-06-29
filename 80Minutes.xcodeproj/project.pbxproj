@@ -1,0 +1,467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B001000A /* EightyMinutesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001000B /* EightyMinutesApp.swift */; };
+		B001000C /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001000D /* AppConstants.swift */; };
+		B001000E /* WalkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001000F /* WalkSession.swift */; };
+		B0010010 /* DailyRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010011 /* DailyRecord.swift */; };
+		B0010012 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010013 /* AppSettings.swift */; };
+		B0010014 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010015 /* NotificationService.swift */; };
+		B0010016 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010017 /* HealthKitService.swift */; };
+		B0010018 /* TimerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010019 /* TimerService.swift */; };
+		B001001A /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001001B /* HapticService.swift */; };
+		B001001C /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001001D /* HomeViewModel.swift */; };
+		B001001E /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001001F /* MainTabView.swift */; };
+		B0010020 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010021 /* HomeView.swift */; };
+		B0010022 /* WalkTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010023 /* WalkTimerView.swift */; };
+		B0010024 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010025 /* HistoryView.swift */; };
+		B0010026 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010027 /* SettingsView.swift */; };
+		B0010028 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010029 /* OnboardingView.swift */; };
+		B001002A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B001002B /* Assets.xcassets */; };
+		B001002C /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B001002D /* HealthKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B001000B /* EightyMinutesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EightyMinutesApp.swift; sourceTree = "<group>"; };
+		B001000D /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		B001000F /* WalkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkSession.swift; sourceTree = "<group>"; };
+		B0010011 /* DailyRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRecord.swift; sourceTree = "<group>"; };
+		B0010013 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		B0010015 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		B0010017 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		B0010019 /* TimerService.swift */ = {isa = PBXFileReference; lastKnownFileType; lastKnownFileType = sourcecode.swift; path = TimerService.swift; sourceTree = "<group>"; };
+		B001001B /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		B001001D /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		B001001F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B0010021 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B0010023 /* WalkTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkTimerView.swift; sourceTree = "<group>"; };
+		B0010025 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		B0010027 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0010029 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B001002B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B001002D /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		B001002E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B001002F /* 80Minutes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "80Minutes.entitlements"; sourceTree = "<group>"; };
+		B0010030 /* 80Minutes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "80Minutes.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B0010031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B001002C /* HealthKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B0010032 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B0010030 /* 80Minutes.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B0010033 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B001002D /* HealthKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B0010034 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B001000B /* EightyMinutesApp.swift */,
+			);
+			name = App;
+			path = Sources/App;
+			sourceTree = "<group>";
+		};
+		B0010035 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B001000F /* WalkSession.swift */,
+				B0010011 /* DailyRecord.swift */,
+				B0010013 /* AppSettings.swift */,
+			);
+			name = Models;
+			path = Sources/Models;
+			sourceTree = "<group>";
+		};
+		B0010036 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B001001D /* HomeViewModel.swift */,
+			);
+			name = ViewModels;
+			path = Sources/ViewModels;
+			sourceTree = "<group>";
+		};
+		B0010037 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B001001F /* MainTabView.swift */,
+				B0010021 /* HomeView.swift */,
+				B0010023 /* WalkTimerView.swift */,
+				B0010025 /* HistoryView.swift */,
+				B0010027 /* SettingsView.swift */,
+				B0010029 /* OnboardingView.swift */,
+			);
+			name = Views;
+			path = Sources/Views;
+			sourceTree = "<group>";
+		};
+		B0010038 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B0010015 /* NotificationService.swift */,
+				B0010017 /* HealthKitService.swift */,
+				B0010019 /* TimerService.swift */,
+				B001001B /* HapticService.swift */,
+			);
+			name = Services;
+			path = Sources/Services;
+			sourceTree = "<group>";
+		};
+		B0010039 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B001000D /* AppConstants.swift */,
+			);
+			name = Utilities;
+			path = Sources/Utilities;
+			sourceTree = "<group>";
+		};
+		B001003A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B001002B /* Assets.xcassets */,
+				B001002E /* Info.plist */,
+				B001002F /* 80Minutes.entitlements */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B001003B /* 80Minutes */ = {
+			isa = PBXGroup;
+			children = (
+				B0010034 /* App */,
+				B0010035 /* Models */,
+				B0010036 /* ViewModels */,
+				B0010037 /* Views */,
+				B0010038 /* Services */,
+				B0010039 /* Utilities */,
+				B001003A /* Resources */,
+			);
+			name = "80Minutes";
+			path = "80Minutes";
+			sourceTree = "<group>";
+		};
+		B001003C = {
+			isa = PBXGroup;
+			children = (
+				B001003B /* 80Minutes */,
+				B0010032 /* Products */,
+				B0010033 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B001003D /* 80Minutes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B001003E /* Build configuration list for PBXNativeTarget "80Minutes" */;
+			buildPhases = (
+				B001003F /* Sources */,
+				B0010031 /* Frameworks */,
+				B0010040 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "80Minutes";
+			productName = "80Minutes";
+			productReference = B0010030 /* 80Minutes.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B0010041 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					B001003D = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = B0010042 /* Build configuration list for PBXProject "80Minutes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B001003C;
+			productRefGroup = B0010032 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B001003D /* 80Minutes */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B0010040 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B001002A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B001003F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B001000A /* EightyMinutesApp.swift in Sources */,
+				B001000C /* AppConstants.swift in Sources */,
+				B001000E /* WalkSession.swift in Sources */,
+				B0010010 /* DailyRecord.swift in Sources */,
+				B0010012 /* AppSettings.swift in Sources */,
+				B0010014 /* NotificationService.swift in Sources */,
+				B0010016 /* HealthKitService.swift in Sources */,
+				B0010018 /* TimerService.swift in Sources */,
+				B001001A /* HapticService.swift in Sources */,
+				B001001C /* HomeViewModel.swift in Sources */,
+				B001001E /* MainTabView.swift in Sources */,
+				B0010020 /* HomeView.swift in Sources */,
+				B0010022 /* WalkTimerView.swift in Sources */,
+				B0010024 /* HistoryView.swift in Sources */,
+				B0010026 /* SettingsView.swift in Sources */,
+				B0010028 /* OnboardingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B0010043 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B0010044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B0010045 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "80Minutes/80Minutes.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "80Minutes/Resources/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.80minutes.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B0010046 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "80Minutes/80Minutes.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "80Minutes/Resources/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.80minutes.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B001003E /* Build configuration list for PBXNativeTarget "80Minutes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0010045 /* Debug */,
+				B0010046 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0010042 /* Build configuration list for PBXProject "80Minutes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0010043 /* Debug */,
+				B0010044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = B0010041 /* Project object */;
+}
