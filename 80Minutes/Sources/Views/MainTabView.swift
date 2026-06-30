@@ -1,22 +1,18 @@
 import SwiftUI
 
 struct MainTabView: View {
+    @EnvironmentObject var manager: WalkSessionManager
+
     var body: some View {
         TabView {
             HomeView()
-                .tabItem {
-                    Label("Home", systemImage: "figure.walk")
-                }
+                .tabItem { Label("Today", systemImage: "figure.walk") }
 
             HistoryView()
-                .tabItem {
-                    Label("History", systemImage: "chart.bar.fill")
-                }
+                .tabItem { Label("Stats", systemImage: "chart.bar.fill") }
 
             SettingsView()
-                .tabItem {
-                    Label("Settings", systemImage: "gearshape.fill")
-                }
+                .tabItem { Label("Settings", systemImage: "gearshape.fill") }
         }
     }
 }

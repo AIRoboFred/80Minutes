@@ -25,6 +25,9 @@
 		B0010028 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010029 /* OnboardingView.swift */; };
 		B001002A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B001002B /* Assets.xcassets */; };
 		B001002C /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B001002D /* HealthKit.framework */; };
+		B0010060 /* WalkState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010061 /* WalkState.swift */; };
+		B0010062 /* WalkSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010063 /* WalkSessionManager.swift */; };
+		B0010064 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0010065 /* AppTheme.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +51,9 @@
 		B001002D /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
 		B001002E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		B001002F /* 80Minutes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "80Minutes.entitlements"; sourceTree = "<group>"; };
+		B0010061 /* WalkState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkState.swift; sourceTree = "<group>"; };
+		B0010063 /* WalkSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkSessionManager.swift; sourceTree = "<group>"; };
+		B0010065 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
 		B0010030 /* 80Minutes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "80Minutes.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -83,6 +89,8 @@
 			isa = PBXGroup;
 			children = (
 				B001000B /* EightyMinutesApp.swift */,
+				B0010061 /* WalkState.swift */,
+				B0010063 /* WalkSessionManager.swift */,
 			);
 			name = App;
 			path = Sources/App;
@@ -138,6 +146,7 @@
 			isa = PBXGroup;
 			children = (
 				B001000D /* AppConstants.swift */,
+				B0010065 /* AppTheme.swift */,
 			);
 			name = Utilities;
 			path = Sources/Utilities;
@@ -263,6 +272,9 @@
 				B0010024 /* HistoryView.swift in Sources */,
 				B0010026 /* SettingsView.swift in Sources */,
 				B0010028 /* OnboardingView.swift in Sources */,
+				B0010060 /* WalkState.swift in Sources */,
+				B0010062 /* WalkSessionManager.swift in Sources */,
+				B0010064 /* AppTheme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

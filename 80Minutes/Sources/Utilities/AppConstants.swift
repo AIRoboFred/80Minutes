@@ -8,9 +8,10 @@ enum AppConstants {
     // MARK: — Defaults
     static let defaultReminderIntervalMinutes: Int = 30
     static let defaultWalkDurationMinutes: Int = 5
-    static let defaultActiveHoursStart: Int = 8   // 08:00
-    static let defaultActiveHoursEnd: Int = 22    // 22:00
-    static let defaultDailyWalkGoal: Int = 8       // walk sessions per day
+    static let defaultActiveHoursStart: Int = 8    // 08:00
+    static let defaultActiveHoursEnd: Int = 18     // 18:00
+    static let defaultSnoozeDurationMinutes: Int = 10
+    // Daily goal is calculated dynamically: (endHour - startHour) * 60 / intervalMinutes
 
     // MARK: — Notification identifiers
     static let walkReminderCategoryID = "WALK_REMINDER"
