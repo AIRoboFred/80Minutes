@@ -19,6 +19,6 @@ final class DailyRecord {
         self.stepCount = 0
     }
 
-    var goalMet: Bool { completedWalks >= AppConstants.defaultDailyWalkGoal }
+    func goalMet(target: Int) -> Bool { completedWalks >= target }
     var totalWalkMinutes: Int { totalWalkSeconds / 60 }
 }

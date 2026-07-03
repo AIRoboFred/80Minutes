@@ -62,13 +62,22 @@ struct HistoryView: View {
 
     private func barColor(for record: DailyRecord?) -> Color {
         guard let record else { return Color.secondary.opacity(0.2) }
-        return record.goalMet ? .green : .orange
+        return record.goalMet(target: dailyGoal) ? .green : .orange
     }
 
     private func barHeight(for record: DailyRecord?) -> CGFloat {
         let completed = record?.completedWalks ?? 0
-        let max = AppConstants.defaultDailyWalkGoal
-        return max(8, CGFloat(completed) / CGFloat(max) * 80)
+        return Swift.max(8, CGFloat(completed) / CGFloat(dailyGoal) * 80)
+    }
+
+    // Default daily goal: 10 active hours / 30 min interval = 20
+    private var dailyGoal: Int {
+        let interval = UserDefaults.standard.integer(forKey: "reminderIntervalMinutes")
+        let start = UserDefaults.standard.integer(forKey: "activeHoursStart")
+        let end = UserDefaults.standard.integer(forKey: "activeHoursEnd")
+        let resolvedInterval = interval > 0 ? interval : AppConstants.defaultReminderIntervalMinutes
+        let hours = max(0, (end > 0 ? end : AppConstants.defaultActiveHoursEnd) - (start > 0 ? start : AppConstants.defaultActiveHoursStart))
+        return max(1, (hours * 60) / resolvedInterval)
     }
 
     private func dayLabel(_ date: Date) -> String {
@@ -91,10 +100,6 @@ private struct DailyRecordRow: View {
                     .foregroundStyle(.secondary)
             }
             Spacer()
-            if record.goalMet {
-                Image(systemName: "checkmark.circle.fill")
-                    .foregroundStyle(.green)
-            }
         }
     }
 }
